@@ -1,0 +1,1340 @@
+{
+    "chunks": [
+        {
+            "start": 0.0,
+            "end": 3.1,
+            "text": " In this video, I will tell you what are ID and classes."
+        },
+        {
+            "start": 3.1,
+            "end": 7.36,
+            "text": " The concept of ID and classes is one of the concepts that are confused."
+        },
+        {
+            "start": 7.36,
+            "end": 12.32,
+            "text": " In fact, when I was learning HTML in my early days, I was confused in the ID and classes."
+        },
+        {
+            "start": 12.32,
+            "end": 14.16,
+            "text": " ID means unique identifier."
+        },
+        {
+            "start": 14.16,
+            "end": 18.82,
+            "text": " If you give an ID to an element, you will not give it to another element."
+        },
+        {
+            "start": 18.82,
+            "end": 24.0,
+            "text": " But the meaning of the class is that if you want to give multiple elements to a property,"
+        },
+        {
+            "start": 24.0,
+            "end": 25.580000000000002,
+            "text": " you will give it multiple classes."
+        },
+        {
+            "start": 25.580000000000002,
+            "end": 29.82,
+            "text": " For example, you can give a class called red, a div, and a form."
+        },
+        {
+            "start": 29.82,
+            "end": 35.3,
+            "text": " Similarly, you can give an article tag or header tag for the class called bg red."
+        },
+        {
+            "start": 35.3,
+            "end": 41.8,
+            "text": " Do like this video because we will go into the computer screen and we will see these things very closely."
+        },
+        {
+            "start": 41.8,
+            "end": 43.3,
+            "text": " Let's roll the intro."
+        },
+        {
+            "start": 43.3,
+            "end": 59.3,
+            "text": " I am back and if you have not accessed the Sigma Web Development course, then access the playlist."
+        },
+        {
+            "start": 59.3,
+            "end": 61.3,
+            "text": " Click here and save the bookmark."
+        },
+        {
+            "start": 61.3,
+            "end": 63.3,
+            "text": " The source code is also being uploaded on GitHub."
+        },
+        {
+            "start": 63.3,
+            "end": 68.3,
+            "text": " I will come here in the folder and make a folder of video number 9."
+        },
+        {
+            "start": 68.3,
+            "end": 77.3,
+            "text": " I will make a folder of video number 9 and after making a folder of video number 9, I will click shift and open it."
+        },
+        {
+            "start": 77.3,
+            "end": 80.3,
+            "text": " You can see that this code is open in BS code."
+        },
+        {
+            "start": 80.3,
+            "end": 84.3,
+            "text": " I will write index.html here and enter the exclamation mark."
+        },
+        {
+            "start": 84.3,
+            "end": 89.3,
+            "text": " Now I will tell you what are the ID and classes."
+        },
+        {
+            "start": 89.3,
+            "end": 91.3,
+            "text": " You will have a basic card or not?"
+        },
+        {
+            "start": 91.3,
+            "end": 93.3,
+            "text": " If you do not have any ID, then you will have no ID."
+        },
+        {
+            "start": 93.3,
+            "end": 95.3,
+            "text": " Do not write in the comment that I do not have ID."
+        },
+        {
+            "start": 95.3,
+            "end": 98.3,
+            "text": " If you go to any place, then you have to show ID."
+        },
+        {
+            "start": 98.3,
+            "end": 101.3,
+            "text": " In some of the cases, to prove your identity."
+        },
+        {
+            "start": 101.3,
+            "end": 103.3,
+            "text": " I am here."
+        },
+        {
+            "start": 103.3,
+            "end": 110.3,
+            "text": " Now if you want to understand ID and classes in the restaurant, then the ID is your identity."
+        },
+        {
+            "start": 110.3,
+            "end": 113.3,
+            "text": " So listen to the story here."
+        },
+        {
+            "start": 113.3,
+            "end": 116.3,
+            "text": " This is John and this is Harry."
+        },
+        {
+            "start": 116.3,
+            "end": 118.3,
+            "text": " They are very good friends."
+        },
+        {
+            "start": 118.3,
+            "end": 120.3,
+            "text": " They are very good friends."
+        },
+        {
+            "start": 120.3,
+            "end": 124.3,
+            "text": " They do not share their lunch and the rest are very good friends."
+        },
+        {
+            "start": 124.3,
+            "end": 129.3,
+            "text": " They do not share their lunch and the rest are friends."
+        },
+        {
+            "start": 129.3,
+            "end": 134.3,
+            "text": " Now you can see that John and Harry have their own ID."
+        },
+        {
+            "start": 134.3,
+            "end": 140.3,
+            "text": " So this is my ID and John's ID looks like this."
+        },
+        {
+            "start": 140.3,
+            "end": 144.3,
+            "text": " So this is John's ID and this is my ID."
+        },
+        {
+            "start": 144.3,
+            "end": 147.3,
+            "text": " Both of us have the same ID."
+        },
+        {
+            "start": 147.3,
+            "end": 155.3,
+            "text": " If you consider that our friend is my friend, Tania and John's friend is Shruti."
+        },
+        {
+            "start": 155.3,
+            "end": 158.3,
+            "text": " So their ID will be different."
+        },
+        {
+            "start": 158.3,
+            "end": 161.3,
+            "text": " This is Tania's ID."
+        },
+        {
+            "start": 161.3,
+            "end": 163.3,
+            "text": " This is Tania's ID."
+        },
+        {
+            "start": 163.3,
+            "end": 166.3,
+            "text": " This ID will be different for every person."
+        },
+        {
+            "start": 166.3,
+            "end": 168.3,
+            "text": " John and Harry were friends."
+        },
+        {
+            "start": 168.3,
+            "end": 170.3,
+            "text": " John's ID is Shruti's ID."
+        },
+        {
+            "start": 170.3,
+            "end": 172.3,
+            "text": " This is Tania's ID."
+        },
+        {
+            "start": 172.3,
+            "end": 174.3,
+            "text": " None of these 4 have the same ID."
+        },
+        {
+            "start": 174.3,
+            "end": 178.3,
+            "text": " If I tell you one of them, I will say 35, 34, 35."
+        },
+        {
+            "start": 178.3,
+            "end": 180.3,
+            "text": " You will understand what Harry is saying."
+        },
+        {
+            "start": 180.3,
+            "end": 190.3,
+            "text": " If I say 46, 46, 47, 47, 47, 46, 46, 47, 47, 47, 47, 47, 48, 49, 49, 50, 51, 52, 53, 54, 55, 56, 56, 57, 58, 59, 59, 59, 59, 60, 60, 60, 60."
+        },
+        {
+            "start": 190.3,
+            "end": 191.3,
+            "text": " If I say 34, 56, 58, 58, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60."
+        },
+        {
+            "start": 191.3,
+            "end": 193.3,
+            "text": " So you will understand what Tania is saying."
+        },
+        {
+            "start": 193.3,
+            "end": 196.3,
+            "text": " So this ID is uniquely identified."
+        },
+        {
+            "start": 196.3,
+            "end": 200.3,
+            "text": " Tania, Harry, Shruti, and John."
+        },
+        {
+            "start": 200.3,
+            "end": 202.3,
+            "text": " So what is this?"
+        },
+        {
+            "start": 202.3,
+            "end": 204.3,
+            "text": " This is their basic ID."
+        },
+        {
+            "start": 204.3,
+            "end": 206.3,
+            "text": " No one else will get this basic ID."
+        },
+        {
+            "start": 206.3,
+            "end": 208.3,
+            "text": " Along with that,"
+        },
+        {
+            "start": 208.3,
+            "end": 213.3,
+            "text": " John and Harry used to study in the same class."
+        },
+        {
+            "start": 213.3,
+            "end": 216.3,
+            "text": " And the name of that class was class 10."
+        },
+        {
+            "start": 216.3,
+            "end": 218.3,
+            "text": " Both of them are in the class 10."
+        },
+        {
+            "start": 218.3,
+            "end": 220.3,
+            "text": " So listen to this."
+        },
+        {
+            "start": 220.3,
+            "end": 222.3,
+            "text": " What is in listening?"
+        },
+        {
+            "start": 222.3,
+            "end": 224.3,
+            "text": " And Shruti is in class 9."
+        },
+        {
+            "start": 224.3,
+            "end": 226.3,
+            "text": " And Tania is in class 9."
+        },
+        {
+            "start": 226.3,
+            "end": 228.3,
+            "text": " So both are in class 9."
+        },
+        {
+            "start": 228.3,
+            "end": 232.3,
+            "text": " Tania is in class 9 and Shruti is in class 9."
+        },
+        {
+            "start": 232.3,
+            "end": 234.3,
+            "text": " So what is Shruti's class 9?"
+        },
+        {
+            "start": 234.3,
+            "end": 236.3,
+            "text": " Tania's class can be 9."
+        },
+        {
+            "start": 236.3,
+            "end": 238.3,
+            "text": " Shruti will have to study in class 9."
+        },
+        {
+            "start": 238.3,
+            "end": 240.3,
+            "text": " Or Harry will have to study in class 10."
+        },
+        {
+            "start": 240.3,
+            "end": 242.3,
+            "text": " And the kids too are in class 9."
+        },
+        {
+            "start": 242.3,
+            "end": 244.3,
+            "text": " So the class means that"
+        },
+        {
+            "start": 244.3,
+            "end": 246.3,
+            "text": " Harry and John are in one class."
+        },
+        {
+            "start": 246.3,
+            "end": 248.3,
+            "text": " So can a class be a multiple?"
+        },
+        {
+            "start": 248.3,
+            "end": 250.3,
+            "text": " A class can be a multiple of a person."
+        },
+        {
+            "start": 250.3,
+            "end": 252.3,
+            "text": " For example, Harry is in class 10."
+        },
+        {
+            "start": 252.3,
+            "end": 254.3,
+            "text": " And this goes into a tuition."
+        },
+        {
+            "start": 254.3,
+            "end": 256.3,
+            "text": " Where this class is in class 10A."
+        },
+        {
+            "start": 256.3,
+            "end": 258.3,
+            "text": " Even in the tuition, there are classes."
+        },
+        {
+            "start": 258.3,
+            "end": 260.3,
+            "text": " So there can be more than one class."
+        },
+        {
+            "start": 260.3,
+            "end": 262.3,
+            "text": " One is class 10."
+        },
+        {
+            "start": 262.3,
+            "end": 264.3,
+            "text": " And one is class 10A."
+        },
+        {
+            "start": 264.3,
+            "end": 266.3,
+            "text": " And along with that,"
+        },
+        {
+            "start": 266.3,
+            "end": 268.3,
+            "text": " if you wear Harry red color t-shirt,"
+        },
+        {
+            "start": 268.3,
+            "end": 270.3,
+            "text": " then its class is red too."
+        },
+        {
+            "start": 270.3,
+            "end": 272.3,
+            "text": " So the class doesn't mean that"
+        },
+        {
+            "start": 272.3,
+            "end": 274.3,
+            "text": " it is classified in this class."
+        },
+        {
+            "start": 274.3,
+            "end": 276.3,
+            "text": " Now come here."
+        },
+        {
+            "start": 276.3,
+            "end": 278.3,
+            "text": " Leave John and Harry Shruti."
+        },
+        {
+            "start": 278.3,
+            "end": 280.3,
+            "text": " Delete this."
+        },
+        {
+            "start": 280.3,
+            "end": 282.3,
+            "text": " I will zoom out and delete it."
+        },
+        {
+            "start": 282.3,
+            "end": 284.3,
+            "text": " Now come to index.htm"
+        },
+        {
+            "start": 284.3,
+            "end": 286.3,
+            "text": " And understand this."
+        },
+        {
+            "start": 286.3,
+            "end": 288.3,
+            "text": " Suppose I have made a div here."
+        },
+        {
+            "start": 288.3,
+            "end": 290.3,
+            "text": " And I have given it a class red."
+        },
+        {
+            "start": 290.3,
+            "end": 292.3,
+            "text": " And I have made a span."
+        },
+        {
+            "start": 292.3,
+            "end": 294.3,
+            "text": " And I have given it a class red."
+        },
+        {
+            "start": 294.3,
+            "end": 296.3,
+            "text": " I can give different elements"
+        },
+        {
+            "start": 296.3,
+            "end": 298.3,
+            "text": " or same class."
+        },
+        {
+            "start": 298.3,
+            "end": 300.3,
+            "text": " But if I want to add an id in any element."
+        },
+        {
+            "start": 300.3,
+            "end": 302.3,
+            "text": " Suppose I have added an id."
+        },
+        {
+            "start": 302.3,
+            "end": 304.3,
+            "text": " I can add anything in id."
+        },
+        {
+            "start": 304.3,
+            "end": 306.3,
+            "text": " So I can't give this id to any other element."
+        },
+        {
+            "start": 306.3,
+            "end": 308.3,
+            "text": " Because this is its foundation."
+        },
+        {
+            "start": 308.3,
+            "end": 310.3,
+            "text": " If it is a second div, then I can't add it."
+        },
+        {
+            "start": 310.3,
+            "end": 312.3,
+            "text": " Even then I have to add something else."
+        },
+        {
+            "start": 312.3,
+            "end": 314.3,
+            "text": " I have added a second div."
+        },
+        {
+            "start": 314.3,
+            "end": 316.3,
+            "text": " And I write a second."
+        },
+        {
+            "start": 316.3,
+            "end": 318.3,
+            "text": " And I will write a first."
+        },
+        {
+            "start": 318.3,
+            "end": 320.3,
+            "text": " So this concept of id and classes"
+        },
+        {
+            "start": 320.3,
+            "end": 322.3,
+            "text": " I personally don't know."
+        },
+        {
+            "start": 322.3,
+            "end": 324.3,
+            "text": " I understood it very late."
+        },
+        {
+            "start": 324.3,
+            "end": 326.3,
+            "text": " I learnt it in my early days."
+        },
+        {
+            "start": 326.3,
+            "end": 328.3,
+            "text": " I didn't tell anyone that id"
+        },
+        {
+            "start": 328.3,
+            "end": 330.3,
+            "text": " uniquely identifies an element."
+        },
+        {
+            "start": 330.3,
+            "end": 332.3,
+            "text": " And the class"
+        },
+        {
+            "start": 332.3,
+            "end": 334.3,
+            "text": " can also be applied in multiple classes."
+        },
+        {
+            "start": 334.3,
+            "end": 336.3,
+            "text": " And only one class can be applied in multiple elements."
+        },
+        {
+            "start": 336.3,
+            "end": 338.3,
+            "text": " Understand."
+        },
+        {
+            "start": 338.3,
+            "end": 340.3,
+            "text": " For example, if I have given it a red class."
+        },
+        {
+            "start": 340.3,
+            "end": 342.3,
+            "text": " I can also give it a BGLO class."
+        },
+        {
+            "start": 342.3,
+            "end": 344.3,
+            "text": " BGLO."
+        },
+        {
+            "start": 344.3,
+            "end": 346.3,
+            "text": " And if we give a class multiple"
+        },
+        {
+            "start": 346.3,
+            "end": 348.3,
+            "text": " then we apply a space."
+        },
+        {
+            "start": 348.3,
+            "end": 350.3,
+            "text": " For example, if I want to add multiple classes"
+        },
+        {
+            "start": 350.3,
+            "end": 352.3,
+            "text": " in this element."
+        },
+        {
+            "start": 352.3,
+            "end": 354.3,
+            "text": " So what will I do?"
+        },
+        {
+            "start": 354.3,
+            "end": 356.3,
+            "text": " I will write a red here."
+        },
+        {
+            "start": 356.3,
+            "end": 358.3,
+            "text": " Then I will write BGLO in space."
+        },
+        {
+            "start": 358.3,
+            "end": 360.3,
+            "text": " So I can give multiple classes in this way."
+        },
+        {
+            "start": 360.3,
+            "end": 362.3,
+            "text": " Same element."
+        },
+        {
+            "start": 362.3,
+            "end": 364.3,
+            "text": " Can I give the same element multiple id?"
+        },
+        {
+            "start": 364.3,
+            "end": 366.3,
+            "text": " Do you have to give someone 2 thousand cards?"
+        },
+        {
+            "start": 366.3,
+            "end": 368.3,
+            "text": " I don't know if anyone is making it."
+        },
+        {
+            "start": 368.3,
+            "end": 370.3,
+            "text": " The first number is one person."
+        },
+        {
+            "start": 370.3,
+            "end": 372.3,
+            "text": " And the second number"
+        },
+        {
+            "start": 372.3,
+            "end": 374.3,
+            "text": " can't be the same as a different person."
+        },
+        {
+            "start": 374.3,
+            "end": 376.3,
+            "text": " Okay?"
+        },
+        {
+            "start": 376.3,
+            "end": 378.3,
+            "text": " Can't be multiple with one person."
+        },
+        {
+            "start": 378.3,
+            "end": 380.3,
+            "text": " Can't be the same with a different person."
+        },
+        {
+            "start": 380.3,
+            "end": 382.3,
+            "text": " But the class."
+        },
+        {
+            "start": 382.3,
+            "end": 384.3,
+            "text": " If I say which color t-shirt you wear."
+        },
+        {
+            "start": 384.3,
+            "end": 386.3,
+            "text": " Or can wear a red color t-shirt."
+        },
+        {
+            "start": 386.3,
+            "end": 388.3,
+            "text": " It's okay. You can find it on the road."
+        },
+        {
+            "start": 388.3,
+            "end": 390.3,
+            "text": " And if you like"
+        },
+        {
+            "start": 390.3,
+            "end": 392.3,
+            "text": " mango or"
+        },
+        {
+            "start": 392.3,
+            "end": 394.3,
+            "text": " banana or"
+        },
+        {
+            "start": 394.3,
+            "end": 396.3,
+            "text": " grapes, you can find multiple people."
+        },
+        {
+            "start": 396.3,
+            "end": 398.3,
+            "text": " So consider it in banana class."
+        },
+        {
+            "start": 398.3,
+            "end": 400.3,
+            "text": " Or grapes class."
+        },
+        {
+            "start": 400.3,
+            "end": 402.3,
+            "text": " Mango class."
+        },
+        {
+            "start": 402.3,
+            "end": 404.3,
+            "text": " So we can classify in one class."
+        },
+        {
+            "start": 404.3,
+            "end": 406.3,
+            "text": " And we can give different elements to one class."
+        },
+        {
+            "start": 406.3,
+            "end": 408.3,
+            "text": " So I hope you understood this."
+        },
+        {
+            "start": 408.3,
+            "end": 410.3,
+            "text": " Now I will write CSS here."
+        },
+        {
+            "start": 410.3,
+            "end": 412.3,
+            "text": " And don't say that you are not studying CSS."
+        },
+        {
+            "start": 412.3,
+            "end": 414.3,
+            "text": " What I am writing in CSS right now."
+        },
+        {
+            "start": 414.3,
+            "end": 416.3,
+            "text": " You can understand it like this."
+        },
+        {
+            "start": 416.3,
+            "end": 418.3,
+            "text": " I am writing some alien language."
+        },
+        {
+            "start": 418.3,
+            "end": 420.3,
+            "text": " Okay? In style.css."
+        },
+        {
+            "start": 420.3,
+            "end": 422.3,
+            "text": " But I am trying to make a point."
+        },
+        {
+            "start": 422.3,
+            "end": 424.3,
+            "text": " I will click here."
+        },
+        {
+            "start": 424.3,
+            "end": 426.3,
+            "text": " I will show you one thing."
+        },
+        {
+            "start": 426.3,
+            "end": 428.3,
+            "text": " One class is in CSS."
+        },
+        {
+            "start": 428.3,
+            "end": 430.3,
+            "text": " How do we target?"
+        },
+        {
+            "start": 430.3,
+            "end": 432.3,
+            "text": " Dot red means red class."
+        },
+        {
+            "start": 432.3,
+            "end": 434.3,
+            "text": " And hash first div means"
+        },
+        {
+            "start": 434.3,
+            "end": 436.3,
+            "text": " id. Dot means class."
+        },
+        {
+            "start": 436.3,
+            "end": 438.3,
+            "text": " Okay? If I say"
+        },
+        {
+            "start": 438.3,
+            "end": 440.3,
+            "text": " that the first div."
+        },
+        {
+            "start": 440.3,
+            "end": 442.3,
+            "text": " Color it as red."
+        },
+        {
+            "start": 442.3,
+            "end": 444.3,
+            "text": " So if you color it as red."
+        },
+        {
+            "start": 444.3,
+            "end": 446.3,
+            "text": " It will be red."
+        },
+        {
+            "start": 446.3,
+            "end": 448.3,
+            "text": " These are the selectors in CSS."
+        },
+        {
+            "start": 448.3,
+            "end": 450.3,
+            "text": " And now I don't want to confuse you."
+        },
+        {
+            "start": 450.3,
+            "end": 452.3,
+            "text": " And I can comment like this in CSS."
+        },
+        {
+            "start": 452.3,
+            "end": 454.3,
+            "text": " Okay? But we will read all these things."
+        },
+        {
+            "start": 454.3,
+            "end": 456.3,
+            "text": " Now what I will do after dot red."
+        },
+        {
+            "start": 456.3,
+            "end": 458.3,
+            "text": " I will write background color red."
+        },
+        {
+            "start": 458.3,
+            "end": 460.3,
+            "text": " And what I will do in dot bg yellow."
+        },
+        {
+            "start": 460.3,
+            "end": 462.3,
+            "text": " Dot bg yellow is my"
+        },
+        {
+            "start": 462.3,
+            "end": 464.3,
+            "text": " I have to put dot."
+        },
+        {
+            "start": 464.3,
+            "end": 466.3,
+            "text": " Dot means class."
+        },
+        {
+            "start": 466.3,
+            "end": 468.3,
+            "text": " And I will yellow background color."
+        },
+        {
+            "start": 468.3,
+            "end": 470.3,
+            "text": " Sorry. I will color it."
+        },
+        {
+            "start": 470.3,
+            "end": 472.3,
+            "text": " I will not color it."
+        },
+        {
+            "start": 472.3,
+            "end": 474.3,
+            "text": " Dot red means color is red."
+        },
+        {
+            "start": 474.3,
+            "end": 476.3,
+            "text": " Look. It is color red."
+        },
+        {
+            "start": 476.3,
+            "end": 478.3,
+            "text": " And background color is yellow."
+        },
+        {
+            "start": 478.3,
+            "end": 480.3,
+            "text": " So you can use it like this."
+        },
+        {
+            "start": 480.3,
+            "end": 482.3,
+            "text": " In CSS. I hope you understand."
+        },
+        {
+            "start": 482.3,
+            "end": 484.3,
+            "text": " Now one thing to note"
+        },
+        {
+            "start": 484.3,
+            "end": 486.3,
+            "text": " is that the id and classes"
+        },
+        {
+            "start": 486.3,
+            "end": 488.3,
+            "text": " are attributes of the element."
+        },
+        {
+            "start": 488.3,
+            "end": 490.3,
+            "text": " This id is attribute."
+        },
+        {
+            "start": 490.3,
+            "end": 492.3,
+            "text": " And this is class attribute. So what are the id classes?"
+        },
+        {
+            "start": 492.3,
+            "end": 494.3,
+            "text": " Are they elements? No."
+        },
+        {
+            "start": 494.3,
+            "end": 496.3,
+            "text": " They are attributes of elements. Now one more"
+        },
+        {
+            "start": 496.3,
+            "end": 498.3,
+            "text": " use of id. I will tell you what is"
+        },
+        {
+            "start": 498.3,
+            "end": 500.3,
+            "text": " the use of id."
+        },
+        {
+            "start": 500.3,
+            "end": 502.3,
+            "text": " If I take you to Wikipedia and"
+        },
+        {
+            "start": 502.3,
+            "end": 504.3,
+            "text": " write the coding."
+        },
+        {
+            "start": 504.3,
+            "end": 506.3,
+            "text": " I will go to another page."
+        },
+        {
+            "start": 506.3,
+            "end": 508.3,
+            "text": " On a big page."
+        },
+        {
+            "start": 508.3,
+            "end": 510.3,
+            "text": " If you go to any page."
+        },
+        {
+            "start": 510.3,
+            "end": 512.3,
+            "text": " What can you do?"
+        },
+        {
+            "start": 512.3,
+            "end": 514.3,
+            "text": " You can take the link of that particular place."
+        },
+        {
+            "start": 514.3,
+            "end": 516.3,
+            "text": " I will show you how it works."
+        },
+        {
+            "start": 516.3,
+            "end": 518.3,
+            "text": " I go to another page. I scroll down."
+        },
+        {
+            "start": 518.3,
+            "end": 520.3,
+            "text": " And here I will"
+        },
+        {
+            "start": 520.3,
+            "end": 522.3,
+            "text": " inspect the id."
+        },
+        {
+            "start": 522.3,
+            "end": 524.3,
+            "text": " This is the id."
+        },
+        {
+            "start": 524.3,
+            "end": 526.3,
+            "text": " I will copy it."
+        },
+        {
+            "start": 526.3,
+            "end": 528.3,
+            "text": " And if I put here"
+        },
+        {
+            "start": 528.3,
+            "end": 530.3,
+            "text": " hashtag and id."
+        },
+        {
+            "start": 530.3,
+            "end": 532.3,
+            "text": " Now I will enter."
+        },
+        {
+            "start": 532.3,
+            "end": 534.3,
+            "text": " I will take it here."
+        },
+        {
+            "start": 534.3,
+            "end": 536.3,
+            "text": " You see if I put it in incognito."
+        },
+        {
+            "start": 536.3,
+            "end": 538.3,
+            "text": " You see if I scroll."
+        },
+        {
+            "start": 538.3,
+            "end": 540.3,
+            "text": " Instead of showing me this."
+        },
+        {
+            "start": 540.3,
+            "end": 542.3,
+            "text": " It has scrolled me."
+        },
+        {
+            "start": 542.3,
+            "end": 544.3,
+            "text": " Because it wants to bring me to this id."
+        },
+        {
+            "start": 544.3,
+            "end": 546.3,
+            "text": " So it works in linking."
+        },
+        {
+            "start": 546.3,
+            "end": 548.3,
+            "text": " So keep this in mind."
+        },
+        {
+            "start": 548.3,
+            "end": 550.3,
+            "text": " You can generate links."
+        },
+        {
+            "start": 550.3,
+            "end": 552.3,
+            "text": " If you write id in hashtag."
+        },
+        {
+            "start": 552.3,
+            "end": 554.3,
+            "text": " When you open that link."
+        },
+        {
+            "start": 554.3,
+            "end": 556.3,
+            "text": " You will see the id."
+        },
+        {
+            "start": 556.3,
+            "end": 558.3,
+            "text": " Like in this case."
+        },
+        {
+            "start": 558.3,
+            "end": 560.3,
+            "text": " You can see that as soon as I enter."
+        },
+        {
+            "start": 560.3,
+            "end": 562.3,
+            "text": " Maybe I made the id wrong."
+        },
+        {
+            "start": 562.3,
+            "end": 564.3,
+            "text": " But you got the point."
+        },
+        {
+            "start": 564.3,
+            "end": 566.3,
+            "text": " I will enter it."
+        },
+        {
+            "start": 566.3,
+            "end": 568.3,
+            "text": " You see I have come down."
+        },
+        {
+            "start": 568.3,
+            "end": 570.3,
+            "text": " I will open incognito."
+        },
+        {
+            "start": 570.3,
+            "end": 572.3,
+            "text": " Or reload it."
+        },
+        {
+            "start": 572.3,
+            "end": 574.3,
+            "text": " I will scroll it."
+        },
+        {
+            "start": 574.3,
+            "end": 576.3,
+            "text": " And after that I will open the new tab."
+        },
+        {
+            "start": 576.3,
+            "end": 578.3,
+            "text": " And I will do this."
+        },
+        {
+            "start": 578.3,
+            "end": 580.3,
+            "text": " See I have scrolled it."
+        },
+        {
+            "start": 580.3,
+            "end": 582.3,
+            "text": " And this id is on that page."
+        },
+        {
+            "start": 582.3,
+            "end": 584.3,
+            "text": " I hope you have understood the id and classes."
+        },
+        {
+            "start": 584.3,
+            "end": 586.3,
+            "text": " The id is like a basic card."
+        },
+        {
+            "start": 586.3,
+            "end": 588.3,
+            "text": " The class means that one person's property."
+        },
+        {
+            "start": 588.3,
+            "end": 590.3,
+            "text": " Like he likes red."
+        },
+        {
+            "start": 590.3,
+            "end": 592.3,
+            "text": " Or which class he is in."
+        },
+        {
+            "start": 592.3,
+            "end": 594.3,
+            "text": " You can give multiple classes."
+        },
+        {
+            "start": 594.3,
+            "end": 596.3,
+            "text": " One element can be red color."
+        },
+        {
+            "start": 596.3,
+            "end": 598.3,
+            "text": " And the other element can be red."
+        },
+        {
+            "start": 598.3,
+            "end": 600.3,
+            "text": " And the background can be yellow."
+        },
+        {
+            "start": 600.3,
+            "end": 602.3,
+            "text": " You can put red class on multiple elements."
+        },
+        {
+            "start": 602.3,
+            "end": 604.3,
+            "text": " You can put red class on fake element."
+        },
+        {
+            "start": 604.3,
+            "end": 606.3,
+            "text": " And you can put red class in one element."
+        },
+        {
+            "start": 606.3,
+            "end": 608.3,
+            "text": " You can put yellow class."
+        },
+        {
+            "start": 608.3,
+            "end": 610.3,
+            "text": " I hope you have understood."
+        },
+        {
+            "start": 610.3,
+            "end": 612.3,
+            "text": " So that's all for now."
+        },
+        {
+            "start": 612.3,
+            "end": 614.3,
+            "text": " I was reading captions."
+        },
+        {
+            "start": 614.3,
+            "end": 616.3,
+            "text": " And I laughed."
+        },
+        {
+            "start": 616.3,
+            "end": 618.3,
+            "text": " I said that the land of the village is my name."
+        },
+        {
+            "start": 618.3,
+            "end": 620.3,
+            "text": " And I laughed 5-10 times."
+        },
+        {
+            "start": 620.3,
+            "end": 622.3,
+            "text": " My name."
+        },
+        {
+            "start": 622.3,
+            "end": 624.3,
+            "text": " So on this, access the playlist."
+        },
+        {
+            "start": 624.3,
+            "end": 626.3,
+            "text": " Access the GitHub."
+        },
+        {
+            "start": 626.3,
+            "end": 628.3,
+            "text": " Like the video."
+        },
+        {
+            "start": 628.3,
+            "end": 630.3,
+            "text": " Write the hashtag sigma batch op in the comment section."
+        },
+        {
+            "start": 630.3,
+            "end": 632.3,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "start": 632.3,
+            "end": 634.3,
+            "text": " And I will see you next time."
+        },
+        {
+            "start": 650.3,
+            "end": 656.3,
+            "text": " ."
+        }
+    ],
+    "text": " In this video, I will tell you what are ID and classes. The concept of ID and classes is one of the concepts that are confused. In fact, when I was learning HTML in my early days, I was confused in the ID and classes. ID means unique identifier. If you give an ID to an element, you will not give it to another element. But the meaning of the class is that if you want to give multiple elements to a property, you will give it multiple classes. For example, you can give a class called red, a div, and a form. Similarly, you can give an article tag or header tag for the class called bg red. Do like this video because we will go into the computer screen and we will see these things very closely. Let's roll the intro. I am back and if you have not accessed the Sigma Web Development course, then access the playlist. Click here and save the bookmark. The source code is also being uploaded on GitHub. I will come here in the folder and make a folder of video number 9. I will make a folder of video number 9 and after making a folder of video number 9, I will click shift and open it. You can see that this code is open in BS code. I will write index.html here and enter the exclamation mark. Now I will tell you what are the ID and classes. You will have a basic card or not? If you do not have any ID, then you will have no ID. Do not write in the comment that I do not have ID. If you go to any place, then you have to show ID. In some of the cases, to prove your identity. I am here. Now if you want to understand ID and classes in the restaurant, then the ID is your identity. So listen to the story here. This is John and this is Harry. They are very good friends. They are very good friends. They do not share their lunch and the rest are very good friends. They do not share their lunch and the rest are friends. Now you can see that John and Harry have their own ID. So this is my ID and John's ID looks like this. So this is John's ID and this is my ID. Both of us have the same ID. If you consider that our friend is my friend, Tania and John's friend is Shruti. So their ID will be different. This is Tania's ID. This is Tania's ID. This ID will be different for every person. John and Harry were friends. John's ID is Shruti's ID. This is Tania's ID. None of these 4 have the same ID. If I tell you one of them, I will say 35, 34, 35. You will understand what Harry is saying. If I say 46, 46, 47, 47, 47, 46, 46, 47, 47, 47, 47, 47, 48, 49, 49, 50, 51, 52, 53, 54, 55, 56, 56, 57, 58, 59, 59, 59, 59, 60, 60, 60, 60. If I say 34, 56, 58, 58, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60. So you will understand what Tania is saying. So this ID is uniquely identified. Tania, Harry, Shruti, and John. So what is this? This is their basic ID. No one else will get this basic ID. Along with that, John and Harry used to study in the same class. And the name of that class was class 10. Both of them are in the class 10. So listen to this. What is in listening? And Shruti is in class 9. And Tania is in class 9. So both are in class 9. Tania is in class 9 and Shruti is in class 9. So what is Shruti's class 9? Tania's class can be 9. Shruti will have to study in class 9. Or Harry will have to study in class 10. And the kids too are in class 9. So the class means that Harry and John are in one class. So can a class be a multiple? A class can be a multiple of a person. For example, Harry is in class 10. And this goes into a tuition. Where this class is in class 10A. Even in the tuition, there are classes. So there can be more than one class. One is class 10. And one is class 10A. And along with that, if you wear Harry red color t-shirt, then its class is red too. So the class doesn't mean that it is classified in this class. Now come here. Leave John and Harry Shruti. Delete this. I will zoom out and delete it. Now come to index.htm And understand this. Suppose I have made a div here. And I have given it a class red. And I have made a span. And I have given it a class red. I can give different elements or same class. But if I want to add an id in any element. Suppose I have added an id. I can add anything in id. So I can't give this id to any other element. Because this is its foundation. If it is a second div, then I can't add it. Even then I have to add something else. I have added a second div. And I write a second. And I will write a first. So this concept of id and classes I personally don't know. I understood it very late. I learnt it in my early days. I didn't tell anyone that id uniquely identifies an element. And the class can also be applied in multiple classes. And only one class can be applied in multiple elements. Understand. For example, if I have given it a red class. I can also give it a BGLO class. BGLO. And if we give a class multiple then we apply a space. For example, if I want to add multiple classes in this element. So what will I do? I will write a red here. Then I will write BGLO in space. So I can give multiple classes in this way. Same element. Can I give the same element multiple id? Do you have to give someone 2 thousand cards? I don't know if anyone is making it. The first number is one person. And the second number can't be the same as a different person. Okay? Can't be multiple with one person. Can't be the same with a different person. But the class. If I say which color t-shirt you wear. Or can wear a red color t-shirt. It's okay. You can find it on the road. And if you like mango or banana or grapes, you can find multiple people. So consider it in banana class. Or grapes class. Mango class. So we can classify in one class. And we can give different elements to one class. So I hope you understood this. Now I will write CSS here. And don't say that you are not studying CSS. What I am writing in CSS right now. You can understand it like this. I am writing some alien language. Okay? In style.css. But I am trying to make a point. I will click here. I will show you one thing. One class is in CSS. How do we target? Dot red means red class. And hash first div means id. Dot means class. Okay? If I say that the first div. Color it as red. So if you color it as red. It will be red. These are the selectors in CSS. And now I don't want to confuse you. And I can comment like this in CSS. Okay? But we will read all these things. Now what I will do after dot red. I will write background color red. And what I will do in dot bg yellow. Dot bg yellow is my I have to put dot. Dot means class. And I will yellow background color. Sorry. I will color it. I will not color it. Dot red means color is red. Look. It is color red. And background color is yellow. So you can use it like this. In CSS. I hope you understand. Now one thing to note is that the id and classes are attributes of the element. This id is attribute. And this is class attribute. So what are the id classes? Are they elements? No. They are attributes of elements. Now one more use of id. I will tell you what is the use of id. If I take you to Wikipedia and write the coding. I will go to another page. On a big page. If you go to any page. What can you do? You can take the link of that particular place. I will show you how it works. I go to another page. I scroll down. And here I will inspect the id. This is the id. I will copy it. And if I put here hashtag and id. Now I will enter. I will take it here. You see if I put it in incognito. You see if I scroll. Instead of showing me this. It has scrolled me. Because it wants to bring me to this id. So it works in linking. So keep this in mind. You can generate links. If you write id in hashtag. When you open that link. You will see the id. Like in this case. You can see that as soon as I enter. Maybe I made the id wrong. But you got the point. I will enter it. You see I have come down. I will open incognito. Or reload it. I will scroll it. And after that I will open the new tab. And I will do this. See I have scrolled it. And this id is on that page. I hope you have understood the id and classes. The id is like a basic card. The class means that one person's property. Like he likes red. Or which class he is in. You can give multiple classes. One element can be red color. And the other element can be red. And the background can be yellow. You can put red class on multiple elements. You can put red class on fake element. And you can put red class in one element. You can put yellow class. I hope you have understood. So that's all for now. I was reading captions. And I laughed. I said that the land of the village is my name. And I laughed 5-10 times. My name. So on this, access the playlist. Access the GitHub. Like the video. Write the hashtag sigma batch op in the comment section. Thank you so much for watching this video. And I will see you next time. ."
+}
